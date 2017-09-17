@@ -1,6 +1,6 @@
 ## Unix Commands
 
-17-09-2017, Singapore:
+**17-09-2017**, _Singapore_:
 
 + echo 
   - echo '' <- Text should be within single quotes. 
