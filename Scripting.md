@@ -36,4 +36,4 @@
   - copy -r /path/to/source-dir /path/to/destination-dir
 + rm
   - use '-f' for **forceful** removal 
-  - use '-i' for **interactive** removal (i.e. question is asked before removing each file. 
+  - use '-i' for **interactive** removal (i.e. question is asked before removing each file.)
